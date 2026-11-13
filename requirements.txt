@@ -1,0 +1,5 @@
+torch
+transformers
+gradio>=4,<5
+sentencepiece
+accelerate

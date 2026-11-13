@@ -4,7 +4,9 @@ AI Chatbot Project - From Concept to Deployment
 """
 
 # %% [1] Install Required Libraries
-!pip install torch transformers gradio sentencepiece accelerate
+# (Was a Colab-style "!pip install ..." line, which is a SyntaxError in a
+# plain .py file. Install the dependencies with:)
+#     pip install -r requirements.txt
 
 # %% [2] Import Libraries
 import torch
